@@ -13,14 +13,16 @@ alias fix-keyboard="xmodmap ~/.Xmodmap && xcape -e 'Control_L=Escape'"
 alias scap="pushd ~/images && scrot -s && popd"
 alias ccap="scrot -s /tmp/screenshot-$(date +%F_%T).png -e 'xclip -selection c -t image/png -i $f'"
 
-alias twitch='google-chrome-stable --app=https://twitch.tv'
 alias yl=$HOME/workspaces/dotfiles/scripts/yl.sh
 
-alias mux=tmuxinator
-alias muxs=tmuxinator start
-alias muxn=tmuxinator new
+# alias mux=tmuxinator
+# alias muxs=tmuxinator start
+# alias muxn=tmuxinator new
 
 alias semsdk='source $HOME/github.com/emsdk/emsdk_env.sh'
+
+alias factory-ssh-tunnel='ssh -fNT -E ~/.ssh/factory-web.log factory-web'
+alias factory-ssh='ssh -t factory "~/bin/factory-session"'
 
 # git aliases
 alias ga='git add'
@@ -90,3 +92,4 @@ alias gstall='git stash --all'
 alias gsu='git submodule update'
 alias gts='git tag -s'
 alias gtv='git tag | sort -V'
+
