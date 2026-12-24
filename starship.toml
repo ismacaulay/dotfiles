@@ -17,6 +17,9 @@ disabled = true
 [gcloud]
 disabled = true
 
+[golang]
+disabled = true
+
 # [hostname]
 # disabled = true
 #
